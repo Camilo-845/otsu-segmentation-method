@@ -1,4 +1,4 @@
-# Método de Otsu para Segmentación
+# Método Otsu para Segmentación
 
 [notebook](./otsu_notebook.ipynb)
 
